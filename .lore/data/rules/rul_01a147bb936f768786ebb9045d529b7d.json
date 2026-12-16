@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:37.743Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": "Do not loop `agx` / `agx usage` while testing: every call hits each account's undocumented usage endpoint, and both vendors answer HTTP 429 when polled hard (Retry-After ~4 min seen 2026-09-24). Use fixtures (provider/*/testdata) and httptest servers instead.",
   "confidence": null,
   "created_at": "2026-10-17T02:40:37.743426000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb936f768786ebb9045d529b7d",
@@ -17,6 +19,11 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_a1c2bde8c2c47d029c4fa4f2209d2a3f",
+    "tag_f08d0e3d988977c4acbb04b21229b0da"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:37.743427000Z"
+  "updated_at": "2026-10-17T02:40:37.743427000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

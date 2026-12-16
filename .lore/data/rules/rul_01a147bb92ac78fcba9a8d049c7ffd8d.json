@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:37.548Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": "Every agx picker or command that can act on 'here' or 'everywhere' defaults to the current folder, takes --all for everywhere, and never widens scope on its own: `sessions move -i` lists this folder's chats; a folder with none exits 1 with 'no chats in <dir>; use --all to pick from every folder'. `agx ws` / `resume -b` are global by design. Owner's rule 2026-10-14.",
   "confidence": null,
   "created_at": "2026-10-17T02:40:37.548587000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb92ac78fcba9a8d049c7ffd8d",
@@ -17,6 +19,12 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_76048277a6d37e94ac4f39bfe7e7dc06",
+    "tag_775553a57764720abae440b1276137f7",
+    "tag_8d2a6984b01179c18efa658a5769985e"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:37.548588000Z"
+  "updated_at": "2026-10-17T02:40:37.548588000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }
