@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:35.821Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": ".volt.yml must NOT declare ldflags.vars: that replaces volt's default ubgo/buildinfo stamping and `agx version` then reports 'dev'. `.volt.yml` sets only `binary: agx` (since 2026-09-24).",
   "confidence": null,
   "created_at": "2026-10-17T02:40:35.821055000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb8bed70e2af92d5267f6f9c0b",
@@ -17,6 +19,11 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_bcec592a464778cd9ae69e48de763ec9",
+    "tag_e4620737acce7d7fa06ca4afce80eb69"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:35.821056000Z"
+  "updated_at": "2026-10-17T02:40:35.821056000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

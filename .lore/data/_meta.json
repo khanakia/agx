@@ -1,4 +1,12 @@
 {
-  "_v": 1,
+  "_v": 2,
+  "features": [
+    "hlc"
+  ],
+  "format": 2,
+  "migrated_at": "2026-12-16T07:36:12Z",
+  "migrated_by": "khanakia",
+  "migrated_via": "agent",
+  "min_lore_version": "0.1.18",
   "project_id": "prj_01a144f172517b4e9c5b5e5fe6c5ce1d"
 }

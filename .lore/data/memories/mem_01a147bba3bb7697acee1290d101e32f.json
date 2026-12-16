@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-17T02:40:41.915Z/0000/",
   "_table": "memories",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "Usage endpoints (both undocumented, both 429 when polled): Claude GET https://api.anthropic.com/api/oauth/usage with Bearer + `anthropic-beta: oauth-2025-04-20`; read limits[] (kind session / weekly_all / weekly_scoped, percent, severity, resets_at, scope.model.display_name), fall back to five_hour / seven_day*; extra_usage passed through (becomes a synthetic 'Extra usage' window when enabled). Codex GET https://chatgpt.com/backend-api/wham/usage with Bearer + ChatGPT-Account-Id; rate_limit.{primary,secondary}_window.{used_percent, limit_window_seconds, reset_at}; windows labelled by length (18000 s = 5-hour, 604800 = weekly, 2592000 = 30-day; the free plan has only the 30-day one). First confirmed via the open-source Claude-Usage-Tracker app (2026-09-24).",
   "confidence": null,
   "created_at": "2026-10-17T02:40:41.915430000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "id": "mem_01a147bba3bb7697acee1290d101e32f",
   "kind": "core",
@@ -14,9 +16,16 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_0d0d7268ee497e879c2e8a22964812b7",
+    "tag_a1c2bde8c2c47d029c4fa4f2209d2a3f",
+    "tag_a443cf586dd57c6ebb87252995efee75",
+    "tag_b268041ed72a7ae596bfab4c0961378e"
+  ],
   "trust_score": 0.5,
   "tx_at": "2026-10-17T02:40:41.915442000Z",
   "updated_at": "2026-10-17T02:40:41.915430000Z",
+  "updated_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "valid_at": null,
   "valid_until": null,
   "validated_by_actor_id": null

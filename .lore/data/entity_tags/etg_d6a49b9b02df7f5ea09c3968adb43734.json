@@ -1,10 +1,13 @@
 {
+  "_hlc": "2026-10-17T02:41:21.370Z/0000/",
   "_table": "entity_tags",
-  "_v": 1,
+  "_v": 2,
   "created_at": "2026-10-17T02:41:21.370390000Z",
+  "created_by": "act_00000000000070008000000000000000",
   "entity_id": "cbr_01a147bc3d8d7b17ab7cb26c6721d516",
   "entity_table": "cookbook_recipes",
   "id": "etg_d6a49b9b02df7f5ea09c3968adb43734",
   "tag_id": "tag_e4620737acce7d7fa06ca4afce80eb69",
-  "updated_at": "2026-10-17T02:41:21.370390000Z"
+  "updated_at": "2026-10-17T02:41:21.370390000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

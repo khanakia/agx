@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-17T02:40:42.990Z/0000/",
   "_table": "memories",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "`agx sessions move` refuses while any Claude process has its cwd in the folder ('Claude is running in this folder (pid N) - exit it first'), because a live session keeps appending to its .jsonl and a move would split the history (provider/claude/alive_*.go). --only <id> may move a conversation while an unrelated one in the folder is live. Fix path: the user exits it with /exit, or with approval send SIGTERM (not SIGKILL) so Claude flushes its transcript; stopping a --remote-control session ends its remote link (seen 2026-09-30).",
   "confidence": null,
   "created_at": "2026-10-17T02:40:42.990334000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "id": "mem_01a147bba7ee751cb8c3f5d3f20277f8",
   "kind": "retrieved",
@@ -14,9 +16,14 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_775553a57764720abae440b1276137f7",
+    "tag_b268041ed72a7ae596bfab4c0961378e"
+  ],
   "trust_score": 0.5,
   "tx_at": "2026-10-17T02:40:42.990343000Z",
   "updated_at": "2026-10-17T02:40:42.990334000Z",
+  "updated_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "valid_at": null,
   "valid_until": null,
   "validated_by_actor_id": null

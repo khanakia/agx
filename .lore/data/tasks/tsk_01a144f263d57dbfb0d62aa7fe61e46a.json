@@ -1,11 +1,13 @@
 {
+  "_hlc": "2026-10-16T17:34:06.154Z/0000/",
   "_table": "tasks",
-  "_v": 1,
+  "_v": 2,
   "assigned_to_actor_id": null,
   "body": "Spec §13 step 2 (seam described in §10). provider gets LoginKind, LoginLauncher, LoginUsageReader; provider/claude implements them.",
   "commitment": "accepted",
   "completed_at": "2026-10-16T17:34:06.154865354Z",
   "created_at": "2026-10-16T13:41:38.389900000Z",
+  "created_by": "act_afbe7ed1d969752697eebecaac20e9dc",
   "created_by_actor_id": "act_afbe7ed1d969752697eebecaac20e9dc",
   "deferred_until": null,
   "due_at": null,
@@ -19,5 +21,6 @@
   "status": "done",
   "tasklist_id": "tlt_01a144f2253175918d9f1b6ab913f8ec",
   "title": "Build 2: provider seam — LoginKind, LoginLauncher, LoginUsageReader",
-  "updated_at": "2026-10-16T17:34:06.154866854Z"
+  "updated_at": "2026-10-16T17:34:06.154866854Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

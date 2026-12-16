@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:36.145Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": "shell.aliases values are pasted into generated shell code, so config validation restricts them to [A-Za-z0-9 _./:=@+-]. Keep that restriction; never widen it to allow quotes, $, ; or backticks. Code: config/ validation.",
   "confidence": null,
   "created_at": "2026-10-17T02:40:36.145957000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb8d317ea28c7fd5a5a7114185",
@@ -17,6 +19,12 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_3f509d1f442c771386bd4fb39b93b52d",
+    "tag_4df08016d1f17bc4b43217bd99e6ffd0",
+    "tag_e2859c3464b1743cbf8451510528d701"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:36.145958000Z"
+  "updated_at": "2026-10-17T02:40:36.145958000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

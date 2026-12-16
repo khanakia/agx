@@ -1,10 +1,12 @@
 {
+  "_hlc": "2026-10-17T02:40:41.754Z/0000/",
   "_table": "decisions",
-  "_v": 1,
+  "_v": 2,
   "archived_at": null,
   "body": "2026-10-16. Codex keeps a ChatGPT-plan login only as refreshable tokens in <home>/auth.json; copying it to another home risks refresh-token rotation, so `agx login add --provider codex --kind oauth-token` is refused and a plan account stays one profile per home. Codex api-key logins (V5) were not verified on purpose: checking needs a metered OpenAI API call; build only when the owner asks.",
   "confidence": null,
   "created_at": "2026-10-17T02:40:41.754774000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "id": "dec_01a147bba31a7bd3933fb9dafa1805ed",
   "last_validated_at": null,
@@ -14,7 +16,12 @@
   "source_ref": "docsi",
   "status": "accepted",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_a443cf586dd57c6ebb87252995efee75",
+    "tag_c37419da3ed57d73b5c0dbad1c933a37"
+  ],
   "title": "Codex: no plan-token logins; API-key logins unbuilt",
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:41.754774000Z"
+  "updated_at": "2026-10-17T02:40:41.754774000Z",
+  "updated_by": "act_596bcaa243e17d28b4dbc5c959064ac5"
 }

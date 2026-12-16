@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:37.237Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": "agx is a public repo and .lore/data is committed: before committing .lore/data grep it for email addresses (only git@github.com may appear) and for local machine paths, secret-manager entry names and tokens. Account names are written as 'the personal account' / 'the work account'.",
   "confidence": null,
   "created_at": "2026-10-17T02:40:37.237476000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb9175774f910bd335ee4125db",
@@ -17,6 +19,12 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_28bd1c1b88827de1814e1cdab048c018",
+    "tag_2a7ab6904d487fe5a5ca362cb405267c",
+    "tag_e2859c3464b1743cbf8451510528d701"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:37.237478000Z"
+  "updated_at": "2026-10-17T02:40:37.237478000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

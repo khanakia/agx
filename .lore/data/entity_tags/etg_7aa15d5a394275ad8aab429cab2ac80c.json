@@ -1,10 +1,13 @@
 {
+  "_hlc": "2026-10-17T02:41:18.699Z/0000/",
   "_table": "entity_tags",
-  "_v": 1,
+  "_v": 2,
   "created_at": "2026-10-17T02:41:18.699634000Z",
+  "created_by": "act_00000000000070008000000000000000",
   "entity_id": "mem_01a147bba979704e9016ae91f9737a7c",
   "entity_table": "memories",
   "id": "etg_7aa15d5a394275ad8aab429cab2ac80c",
   "tag_id": "tag_3f509d1f442c771386bd4fb39b93b52d",
-  "updated_at": "2026-10-17T02:41:18.699634000Z"
+  "updated_at": "2026-10-17T02:41:18.699634000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

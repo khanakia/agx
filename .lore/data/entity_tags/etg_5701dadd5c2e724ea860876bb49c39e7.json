@@ -1,10 +1,13 @@
 {
+  "_hlc": "2026-10-17T02:41:14.240Z/0000/",
   "_table": "entity_tags",
-  "_v": 1,
+  "_v": 2,
   "created_at": "2026-10-17T02:41:14.240272000Z",
+  "created_by": "act_00000000000070008000000000000000",
   "entity_id": "dec_01a147bb9db67c6b9bf643d5d8aa772e",
   "entity_table": "decisions",
   "id": "etg_5701dadd5c2e724ea860876bb49c39e7",
   "tag_id": "tag_4df08016d1f17bc4b43217bd99e6ffd0",
-  "updated_at": "2026-10-17T02:41:14.240272000Z"
+  "updated_at": "2026-10-17T02:41:14.240272000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }

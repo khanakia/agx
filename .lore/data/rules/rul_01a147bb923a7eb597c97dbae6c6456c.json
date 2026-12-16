@@ -1,12 +1,14 @@
 {
+  "_hlc": "2026-10-17T02:40:37.434Z/0000/",
   "_table": "rules",
-  "_v": 1,
+  "_v": 2,
   "activation": "always",
   "applies_to_description": null,
   "archived_at": null,
   "body": "README.md is bound by docsync (.ds/, remote defs in a comment block above '## License'); never put ds:def markers in .go files. `task docs:check` must report 0 errors; when it flags a sentence, fix it if untrue, then `ds ack`. CI runs it as the `docs` job (since 566fd28, 2026-10-16).",
   "confidence": null,
   "created_at": "2026-10-17T02:40:37.434962000Z",
+  "created_by": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "created_by_actor_id": "act_596bcaa243e17d28b4dbc5c959064ac5",
   "globs": null,
   "id": "rul_01a147bb923a7eb597c97dbae6c6456c",
@@ -17,6 +19,10 @@
   "source_kind": "manual",
   "source_ref": "docsi",
   "superseded_by_id": null,
+  "tag_ids": [
+    "tag_5c4af3a6eaa6739eba785d5c3a35d730"
+  ],
   "trust_score": 0.5,
-  "updated_at": "2026-10-17T02:40:37.434963000Z"
+  "updated_at": "2026-10-17T02:40:37.434963000Z",
+  "updated_by": "act_00000000000070008000000000000000"
 }
