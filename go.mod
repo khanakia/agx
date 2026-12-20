@@ -8,7 +8,7 @@ require (
 	github.com/spf13/pflag v1.0.9
 	github.com/ubgo/appdir v0.1.4
 	github.com/ubgo/voltkit/output v0.2.2
-	github.com/ubgo/voltkit/versioncmd v0.2.3
+	github.com/ubgo/voltkit/versioncmd v0.2.4
 	golang.org/x/term v0.45.0
 	gopkg.in/yaml.v3 v3.0.1
 )
